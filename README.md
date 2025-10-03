@@ -27,7 +27,6 @@ Demonstração no [Youtube](https://www.youtube.com/watch?time_continue=37&v=KRn
 12. Overhead R
 
 ## MIDINoteNames
-Arquivo `Midimap.txt`
 ```txt
 # MIDI note/CC name map
 59 Ride Edge
