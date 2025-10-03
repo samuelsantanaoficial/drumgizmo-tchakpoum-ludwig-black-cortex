@@ -1,0 +1,132 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<drumkit name="Ludwig Black Cortex" samplerate="44100" description="" version="1.0">
+
+	<channels>
+		<channel name="Kick In"/>
+		<channel name="Kick Out"/>
+		<channel name="Snare Top"/>
+		<channel name="Snare Bot"/>
+		<channel name="Hihat"/>
+		<channel name="Tom 1"/>
+		<channel name="Tom 2"/>
+		<channel name="Tom 3"/>
+		<channel name="Floortom 1"/>
+		<channel name="Floortom 2"/>
+		<channel name="Overhead L"/>
+		<channel name="Overhead R"/>
+	</channels>
+
+	<instruments>
+
+		<instrument name="BlackCortex Bass Drum" file="Kit/BlackCortex Bass Drum.xml">
+			<channelmap in="Kick In"    out="Kick In"  main="true"/>
+			<channelmap in="Kick Out"   out="Kick Out" main="true"/>
+			<channelmap in="Snare Top"  out="Snare Top"/>
+			<channelmap in="Snare Bot"  out="Snare Bot"/>
+			<channelmap in="Overhead L" out="Overhead L"/>
+			<channelmap in="Overhead R" out="Overhead R"/>
+		</instrument>
+
+		<instrument name="BlackCortex Snare sidestick" file="Kit/BlackCortex Snare sidestick.xml">
+			<channelmap in="Snare Top"  out="Snare Top" main="true"/>
+			<channelmap in="Snare Bot"  out="Snare Bot" main="true"/>
+			<channelmap in="Overhead L" out="Overhead L"/>
+			<channelmap in="Overhead R" out="Overhead R"/>
+		</instrument>
+
+		<instrument name="BlackCortex Snare center" file="Kit/BlackCortex Snare center.xml">
+			<channelmap in="Snare Top"  out="Snare Top" main="true"/>
+			<channelmap in="Snare Bot"  out="Snare Bot" main="true"/>
+			<channelmap in="Overhead L" out="Overhead L"/>
+			<channelmap in="Overhead R" out="Overhead R"/>
+		</instrument>
+
+		<instrument name="BlackCortex Snare rimshot" file="Kit/BlackCortex Snare rimshot.xml">
+			<channelmap in="Snare Top"  out="Snare Top" main="true"/>
+			<channelmap in="Snare Bot"  out="Snare Bot" main="true"/>
+			<channelmap in="Overhead L" out="Overhead L"/>
+			<channelmap in="Overhead R" out="Overhead R"/>
+		</instrument>
+
+		<instrument name="BlackCortex Snare edge" file="Kit/BlackCortex Snare edge.xml">
+			<channelmap in="Snare Top"  out="Snare Top" main="true"/>
+			<channelmap in="Snare Bot"  out="Snare Bot" main="true"/>
+			<channelmap in="Overhead L" out="Overhead L"/>
+			<channelmap in="Overhead R" out="Overhead R"/>
+		</instrument>
+
+		<instrument name="BlackCortex Hihat closed edge" file="Kit/BlackCortex Hihat closed edge.xml" group="hihat">
+			<channelmap in="Hihat"  out="Hihat" main="true"/>
+			<channelmap in="Overhead L" out="Overhead L"/>
+			<channelmap in="Overhead R" out="Overhead R"/>
+		</instrument>
+
+		<instrument name="BlackCortex Hihat closed pedal" file="Kit/BlackCortex Hihat closed pedal.xml" group="hihat">
+			<channelmap in="Hihat"  out="Hihat" main="true"/>
+			<channelmap in="Overhead L" out="Overhead L"/>
+			<channelmap in="Overhead R" out="Overhead R"/>
+		</instrument>
+
+		<instrument name="BlackCortex Hihat open full edge" file="Kit/BlackCortex Hihat open full edge.xml" group="hihat">
+			<channelmap in="Hihat"  out="Hihat" main="true"/>
+			<channelmap in="Overhead L" out="Overhead L"/>
+			<channelmap in="Overhead R" out="Overhead R"/>
+		</instrument>
+
+		<instrument name="BlackCortex Floortom 2" file="Kit/BlackCortex Floortom 2.xml">
+			<channelmap in="Floortom 2"  out="Floortom 2" main="true"/>
+			<channelmap in="Overhead L" out="Overhead L"/>
+			<channelmap in="Overhead R" out="Overhead R"/>
+		</instrument>
+
+		<instrument name="BlackCortex Floortom 1" file="Kit/BlackCortex Floortom 1.xml">
+			<channelmap in="Floortom 1"  out="Floortom 1" main="true"/>
+			<channelmap in="Overhead L" out="Overhead L"/>
+			<channelmap in="Overhead R" out="Overhead R"/>
+		</instrument>
+
+		<instrument name="BlackCortex Tom 3" file="Kit/BlackCortex Tom 3.xml">
+			<channelmap in="Tom 3"  out="Tom 3" main="true"/>
+			<channelmap in="Overhead L" out="Overhead L"/>
+			<channelmap in="Overhead R" out="Overhead R"/>
+		</instrument>
+
+		<instrument name="BlackCortex Tom 2" file="Kit/BlackCortex Tom 2.xml">
+			<channelmap in="Tom 2"  out="Tom 2" main="true"/>
+			<channelmap in="Overhead L" out="Overhead L"/>
+			<channelmap in="Overhead R" out="Overhead R"/>
+		</instrument>
+
+		<instrument name="BlackCortex Tom 1" file="Kit/BlackCortex Tom 1.xml">
+			<channelmap in="Tom 1"  out="Tom 1" main="true"/>
+			<channelmap in="Overhead L" out="Overhead L"/>
+			<channelmap in="Overhead R" out="Overhead R"/>
+		</instrument>
+
+		<instrument name="Sabian Crash 1 edge" file="Kit/Sabian Crash 1 edge.xml">
+			<channelmap in="Overhead L" out="Overhead L" main="true"/>
+			<channelmap in="Overhead R" out="Overhead R" main="true"/>
+		</instrument>
+
+		<instrument name="Sabian Crash 2 edge" file="Kit/Sabian Crash 2 edge.xml">
+			<channelmap in="Overhead L" out="Overhead L" main="true"/>
+			<channelmap in="Overhead R" out="Overhead R" main="true"/>
+		</instrument>
+
+		<instrument name="Istanbul Ride bell" file="Kit/Istanbul Ride bell.xml">
+			<channelmap in="Overhead L" out="Overhead L" main="true"/>
+			<channelmap in="Overhead R" out="Overhead R" main="true"/>
+		</instrument>
+
+		<instrument name="Istanbul Ride bow" file="Kit/Istanbul Ride bow.xml">
+			<channelmap in="Overhead L" out="Overhead L" main="true"/>
+			<channelmap in="Overhead R" out="Overhead R" main="true"/>
+		</instrument>
+
+		<instrument name="Istanbul Ride edge" file="Kit/Istanbul Ride edge.xml">
+			<channelmap in="Overhead L" out="Overhead L" main="true"/>
+			<channelmap in="Overhead R" out="Overhead R" main="true"/>
+		</instrument>
+	</instruments>
+
+</drumkit>

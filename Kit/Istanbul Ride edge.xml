@@ -1,0 +1,69 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<instrument name="Istanbul Ride edge" version="2.0">
+	<samples>
+		<sample power="01" name="Ride Istanbul agop sigature edge A 01">
+			<audiofile filechannel="1" file="Samples/Ride Istanbul agop sigature edge A 01.wav" channel="Overhead L"/>
+			<audiofile filechannel="2" file="Samples/Ride Istanbul agop sigature edge A 01.wav" channel="Overhead R"/>
+		</sample>
+		<sample power="01" name="Ride Istanbul agop sigature edge B 01">
+			<audiofile filechannel="1" file="Samples/Ride Istanbul agop sigature edge B 01.wav" channel="Overhead L"/>
+			<audiofile filechannel="2" file="Samples/Ride Istanbul agop sigature edge B 01.wav" channel="Overhead R"/>
+		</sample>
+		<sample power="02" name="Ride Istanbul agop sigature edge A 02">
+			<audiofile filechannel="1" file="Samples/Ride Istanbul agop sigature edge A 02.wav" channel="Overhead L"/>
+			<audiofile filechannel="2" file="Samples/Ride Istanbul agop sigature edge A 02.wav" channel="Overhead R"/>
+		</sample>
+		<sample power="02" name="Ride Istanbul agop sigature edge B 02">
+			<audiofile filechannel="1" file="Samples/Ride Istanbul agop sigature edge B 02.wav" channel="Overhead L"/>
+			<audiofile filechannel="2" file="Samples/Ride Istanbul agop sigature edge B 02.wav" channel="Overhead R"/>
+		</sample>
+		<sample power="03" name="Ride Istanbul agop sigature edge A 03">
+			<audiofile filechannel="1" file="Samples/Ride Istanbul agop sigature edge A 03.wav" channel="Overhead L"/>
+			<audiofile filechannel="2" file="Samples/Ride Istanbul agop sigature edge A 03.wav" channel="Overhead R"/>
+		</sample>
+		<sample power="03" name="Ride Istanbul agop sigature edge B 03">
+			<audiofile filechannel="1" file="Samples/Ride Istanbul agop sigature edge B 03.wav" channel="Overhead L"/>
+			<audiofile filechannel="2" file="Samples/Ride Istanbul agop sigature edge B 03.wav" channel="Overhead R"/>
+		</sample>
+		<sample power="04" name="Ride Istanbul agop sigature edge A 04">
+			<audiofile filechannel="1" file="Samples/Ride Istanbul agop sigature edge A 04.wav" channel="Overhead L"/>
+			<audiofile filechannel="2" file="Samples/Ride Istanbul agop sigature edge A 04.wav" channel="Overhead R"/>
+		</sample>
+		<sample power="04" name="Ride Istanbul agop sigature edge B 04">
+			<audiofile filechannel="1" file="Samples/Ride Istanbul agop sigature edge B 04.wav" channel="Overhead L"/>
+			<audiofile filechannel="2" file="Samples/Ride Istanbul agop sigature edge B 04.wav" channel="Overhead R"/>
+		</sample>
+		<sample power="05" name="Ride Istanbul agop sigature edge A 05">
+			<audiofile filechannel="1" file="Samples/Ride Istanbul agop sigature edge A 05.wav" channel="Overhead L"/>
+			<audiofile filechannel="2" file="Samples/Ride Istanbul agop sigature edge A 05.wav" channel="Overhead R"/>
+		</sample>
+		<sample power="05" name="Ride Istanbul agop sigature edge B 05">
+			<audiofile filechannel="1" file="Samples/Ride Istanbul agop sigature edge B 05.wav" channel="Overhead L"/>
+			<audiofile filechannel="2" file="Samples/Ride Istanbul agop sigature edge B 05.wav" channel="Overhead R"/>
+		</sample>
+		<sample power="06" name="Ride Istanbul agop sigature edge A 06">
+			<audiofile filechannel="1" file="Samples/Ride Istanbul agop sigature edge A 06.wav" channel="Overhead L"/>
+			<audiofile filechannel="2" file="Samples/Ride Istanbul agop sigature edge A 06.wav" channel="Overhead R"/>
+		</sample>
+		<sample power="06" name="Ride Istanbul agop sigature edge B 06">
+			<audiofile filechannel="1" file="Samples/Ride Istanbul agop sigature edge B 06.wav" channel="Overhead L"/>
+			<audiofile filechannel="2" file="Samples/Ride Istanbul agop sigature edge B 06.wav" channel="Overhead R"/>
+		</sample>
+		<sample power="07" name="Ride Istanbul agop sigature edge A 07">
+			<audiofile filechannel="1" file="Samples/Ride Istanbul agop sigature edge A 07.wav" channel="Overhead L"/>
+			<audiofile filechannel="2" file="Samples/Ride Istanbul agop sigature edge A 07.wav" channel="Overhead R"/>
+		</sample>
+		<sample power="07" name="Ride Istanbul agop sigature edge B 07">
+			<audiofile filechannel="1" file="Samples/Ride Istanbul agop sigature edge B 07.wav" channel="Overhead L"/>
+			<audiofile filechannel="2" file="Samples/Ride Istanbul agop sigature edge B 07.wav" channel="Overhead R"/>
+		</sample>
+		<sample power="08" name="Ride Istanbul agop sigature edge A 08">
+			<audiofile filechannel="1" file="Samples/Ride Istanbul agop sigature edge A 08.wav" channel="Overhead L"/>
+			<audiofile filechannel="2" file="Samples/Ride Istanbul agop sigature edge A 08.wav" channel="Overhead R"/>
+		</sample>
+		<sample power="08" name="Ride Istanbul agop sigature edge B 08">
+			<audiofile filechannel="1" file="Samples/Ride Istanbul agop sigature edge B 08.wav" channel="Overhead L"/>
+			<audiofile filechannel="2" file="Samples/Ride Istanbul agop sigature edge B 08.wav" channel="Overhead R"/>
+		</sample>
+	</samples>
+</instrument>

@@ -1,0 +1,125 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<instrument name="BlackCortex Tom 2" version="2.0">
+	<samples>
+		<sample power="01" name="Black cortex Tom 13v2 ctr A 01">
+			<audiofile filechannel="1" file="Samples/Black cortex Tom 13v2 ctr A 01.wav" channel="Tom 2"/>
+			<audiofile filechannel="2" file="Samples/Black cortex Tom 13v2 ctr A 01.wav" channel="Overhead L"/>
+			<audiofile filechannel="3" file="Samples/Black cortex Tom 13v2 ctr A 01.wav" channel="Overhead R"/>
+		</sample>
+		<sample power="01" name="Black cortex Tom 13v2 ctr B 01">
+			<audiofile filechannel="1" file="Samples/Black cortex Tom 13v2 ctr B 01.wav" channel="Tom 2"/>
+			<audiofile filechannel="2" file="Samples/Black cortex Tom 13v2 ctr B 01.wav" channel="Overhead L"/>
+			<audiofile filechannel="3" file="Samples/Black cortex Tom 13v2 ctr B 01.wav" channel="Overhead R"/>
+		</sample>
+		<sample power="02" name="Black cortex Tom 13v2 ctr A 02">
+			<audiofile filechannel="1" file="Samples/Black cortex Tom 13v2 ctr A 02.wav" channel="Tom 2"/>
+			<audiofile filechannel="2" file="Samples/Black cortex Tom 13v2 ctr A 02.wav" channel="Overhead L"/>
+			<audiofile filechannel="3" file="Samples/Black cortex Tom 13v2 ctr A 02.wav" channel="Overhead R"/>
+		</sample>
+		<sample power="02" name="Black cortex Tom 13v2 ctr B 02">
+			<audiofile filechannel="1" file="Samples/Black cortex Tom 13v2 ctr B 02.wav" channel="Tom 2"/>
+			<audiofile filechannel="2" file="Samples/Black cortex Tom 13v2 ctr B 02.wav" channel="Overhead L"/>
+			<audiofile filechannel="3" file="Samples/Black cortex Tom 13v2 ctr B 02.wav" channel="Overhead R"/>
+		</sample>
+		<sample power="03" name="Black cortex Tom 13v2 ctr A 03">
+			<audiofile filechannel="1" file="Samples/Black cortex Tom 13v2 ctr A 03.wav" channel="Tom 2"/>
+			<audiofile filechannel="2" file="Samples/Black cortex Tom 13v2 ctr A 03.wav" channel="Overhead L"/>
+			<audiofile filechannel="3" file="Samples/Black cortex Tom 13v2 ctr A 03.wav" channel="Overhead R"/>
+		</sample>
+		<sample power="03" name="Black cortex Tom 13v2 ctr B 03">
+			<audiofile filechannel="1" file="Samples/Black cortex Tom 13v2 ctr B 03.wav" channel="Tom 2"/>
+			<audiofile filechannel="2" file="Samples/Black cortex Tom 13v2 ctr B 03.wav" channel="Overhead L"/>
+			<audiofile filechannel="3" file="Samples/Black cortex Tom 13v2 ctr B 03.wav" channel="Overhead R"/>
+		</sample>
+		<sample power="04" name="Black cortex Tom 13v2 ctr A 04">
+			<audiofile filechannel="1" file="Samples/Black cortex Tom 13v2 ctr A 04.wav" channel="Tom 2"/>
+			<audiofile filechannel="2" file="Samples/Black cortex Tom 13v2 ctr A 04.wav" channel="Overhead L"/>
+			<audiofile filechannel="3" file="Samples/Black cortex Tom 13v2 ctr A 04.wav" channel="Overhead R"/>
+		</sample>
+		<sample power="04" name="Black cortex Tom 13v2 ctr B 04">
+			<audiofile filechannel="1" file="Samples/Black cortex Tom 13v2 ctr B 04.wav" channel="Tom 2"/>
+			<audiofile filechannel="2" file="Samples/Black cortex Tom 13v2 ctr B 04.wav" channel="Overhead L"/>
+			<audiofile filechannel="3" file="Samples/Black cortex Tom 13v2 ctr B 04.wav" channel="Overhead R"/>
+		</sample>
+		<sample power="05" name="Black cortex Tom 13v2 ctr A 05">
+			<audiofile filechannel="1" file="Samples/Black cortex Tom 13v2 ctr A 05.wav" channel="Tom 2"/>
+			<audiofile filechannel="2" file="Samples/Black cortex Tom 13v2 ctr A 05.wav" channel="Overhead L"/>
+			<audiofile filechannel="3" file="Samples/Black cortex Tom 13v2 ctr A 05.wav" channel="Overhead R"/>
+		</sample>
+		<sample power="05" name="Black cortex Tom 13v2 ctr B 05">
+			<audiofile filechannel="1" file="Samples/Black cortex Tom 13v2 ctr B 05.wav" channel="Tom 2"/>
+			<audiofile filechannel="2" file="Samples/Black cortex Tom 13v2 ctr B 05.wav" channel="Overhead L"/>
+			<audiofile filechannel="3" file="Samples/Black cortex Tom 13v2 ctr B 05.wav" channel="Overhead R"/>
+		</sample>
+		<sample power="06" name="Black cortex Tom 13v2 ctr A 06">
+			<audiofile filechannel="1" file="Samples/Black cortex Tom 13v2 ctr A 06.wav" channel="Tom 2"/>
+			<audiofile filechannel="2" file="Samples/Black cortex Tom 13v2 ctr A 06.wav" channel="Overhead L"/>
+			<audiofile filechannel="3" file="Samples/Black cortex Tom 13v2 ctr A 06.wav" channel="Overhead R"/>
+		</sample>
+		<sample power="06" name="Black cortex Tom 13v2 ctr B 06">
+			<audiofile filechannel="1" file="Samples/Black cortex Tom 13v2 ctr B 06.wav" channel="Tom 2"/>
+			<audiofile filechannel="2" file="Samples/Black cortex Tom 13v2 ctr B 06.wav" channel="Overhead L"/>
+			<audiofile filechannel="3" file="Samples/Black cortex Tom 13v2 ctr B 06.wav" channel="Overhead R"/>
+		</sample>
+		<sample power="07" name="Black cortex Tom 13v2 ctr A 07">
+			<audiofile filechannel="1" file="Samples/Black cortex Tom 13v2 ctr A 07.wav" channel="Tom 2"/>
+			<audiofile filechannel="2" file="Samples/Black cortex Tom 13v2 ctr A 07.wav" channel="Overhead L"/>
+			<audiofile filechannel="3" file="Samples/Black cortex Tom 13v2 ctr A 07.wav" channel="Overhead R"/>
+		</sample>
+		<sample power="07" name="Black cortex Tom 13v2 ctr B 07">
+			<audiofile filechannel="1" file="Samples/Black cortex Tom 13v2 ctr B 07.wav" channel="Tom 2"/>
+			<audiofile filechannel="2" file="Samples/Black cortex Tom 13v2 ctr B 07.wav" channel="Overhead L"/>
+			<audiofile filechannel="3" file="Samples/Black cortex Tom 13v2 ctr B 07.wav" channel="Overhead R"/>
+		</sample>
+		<sample power="08" name="Black cortex Tom 13v2 ctr A 08">
+			<audiofile filechannel="1" file="Samples/Black cortex Tom 13v2 ctr A 08.wav" channel="Tom 2"/>
+			<audiofile filechannel="2" file="Samples/Black cortex Tom 13v2 ctr A 08.wav" channel="Overhead L"/>
+			<audiofile filechannel="3" file="Samples/Black cortex Tom 13v2 ctr A 08.wav" channel="Overhead R"/>
+		</sample>
+		<sample power="08" name="Black cortex Tom 13v2 ctr B 08">
+			<audiofile filechannel="1" file="Samples/Black cortex Tom 13v2 ctr B 08.wav" channel="Tom 2"/>
+			<audiofile filechannel="2" file="Samples/Black cortex Tom 13v2 ctr B 08.wav" channel="Overhead L"/>
+			<audiofile filechannel="3" file="Samples/Black cortex Tom 13v2 ctr B 08.wav" channel="Overhead R"/>
+		</sample>
+		<sample power="09" name="Black cortex Tom 13v2 ctr A 09">
+			<audiofile filechannel="1" file="Samples/Black cortex Tom 13v2 ctr A 09.wav" channel="Tom 2"/>
+			<audiofile filechannel="2" file="Samples/Black cortex Tom 13v2 ctr A 09.wav" channel="Overhead L"/>
+			<audiofile filechannel="3" file="Samples/Black cortex Tom 13v2 ctr A 09.wav" channel="Overhead R"/>
+		</sample>
+		<sample power="09" name="Black cortex Tom 13v2 ctr B 09">
+			<audiofile filechannel="1" file="Samples/Black cortex Tom 13v2 ctr B 09.wav" channel="Tom 2"/>
+			<audiofile filechannel="2" file="Samples/Black cortex Tom 13v2 ctr B 09.wav" channel="Overhead L"/>
+			<audiofile filechannel="3" file="Samples/Black cortex Tom 13v2 ctr B 09.wav" channel="Overhead R"/>
+		</sample>
+		<sample power="10" name="Black cortex Tom 13v2 ctr A 10">
+			<audiofile filechannel="1" file="Samples/Black cortex Tom 13v2 ctr A 10.wav" channel="Tom 1"/>
+			<audiofile filechannel="2" file="Samples/Black cortex Tom 13v2 ctr A 10.wav" channel="Overhead L"/>
+			<audiofile filechannel="3" file="Samples/Black cortex Tom 13v2 ctr A 10.wav" channel="Overhead R"/>
+		</sample>
+		<sample power="10" name="Black cortex Tom 13v2 ctr B 10">
+			<audiofile filechannel="1" file="Samples/Black cortex Tom 13v2 ctr B 10.wav" channel="Tom 1"/>
+			<audiofile filechannel="2" file="Samples/Black cortex Tom 13v2 ctr B 10.wav" channel="Overhead L"/>
+			<audiofile filechannel="3" file="Samples/Black cortex Tom 13v2 ctr B 10.wav" channel="Overhead R"/>
+		</sample>
+		<sample power="11" name="Black cortex Tom 13v2 ctr A 11">
+			<audiofile filechannel="1" file="Samples/Black cortex Tom 13v2 ctr A 11.wav" channel="Tom 1"/>
+			<audiofile filechannel="2" file="Samples/Black cortex Tom 13v2 ctr A 11.wav" channel="Overhead L"/>
+			<audiofile filechannel="3" file="Samples/Black cortex Tom 13v2 ctr A 11.wav" channel="Overhead R"/>
+		</sample>
+		<sample power="11" name="Black cortex Tom 13v2 ctr B 11">
+			<audiofile filechannel="1" file="Samples/Black cortex Tom 13v2 ctr B 11.wav" channel="Tom 1"/>
+			<audiofile filechannel="2" file="Samples/Black cortex Tom 13v2 ctr B 11.wav" channel="Overhead L"/>
+			<audiofile filechannel="3" file="Samples/Black cortex Tom 13v2 ctr B 11.wav" channel="Overhead R"/>
+		</sample>
+		<sample power="12" name="Black cortex Tom 13v2 ctr A 12">
+			<audiofile filechannel="1" file="Samples/Black cortex Tom 13v2 ctr A 12.wav" channel="Tom 1"/>
+			<audiofile filechannel="2" file="Samples/Black cortex Tom 13v2 ctr A 12.wav" channel="Overhead L"/>
+			<audiofile filechannel="3" file="Samples/Black cortex Tom 13v2 ctr A 12.wav" channel="Overhead R"/>
+		</sample>
+		<sample power="12" name="Black cortex Tom 13v2 ctr B 12">
+			<audiofile filechannel="1" file="Samples/Black cortex Tom 13v2 ctr B 12.wav" channel="Tom 1"/>
+			<audiofile filechannel="2" file="Samples/Black cortex Tom 13v2 ctr B 12.wav" channel="Overhead L"/>
+			<audiofile filechannel="3" file="Samples/Black cortex Tom 13v2 ctr B 12.wav" channel="Overhead R"/>
+		</sample>
+	</samples>
+</instrument>

@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<midimap>
+	<map note="35" instr="BlackCortex Bass Drum"/>
+	<map note="36" instr="BlackCortex Bass Drum"/>
+	<map note="37" instr="BlackCortex Snare sidestick"/>
+	<map note="38" instr="BlackCortex Snare center"/>
+	<map note="39" instr="BlackCortex Snare rimshot"/>
+	<map note="40" instr="BlackCortex Snare edge"/>
+	<map note="41" instr="BlackCortex Floortom 2"/>
+	<map note="42" instr="BlackCortex Hihat closed edge"/>
+	<map note="43" instr="BlackCortex Floortom 1"/>
+	<map note="44" instr="BlackCortex Hihat closed pedal"/>
+	<map note="45" instr="BlackCortex Tom 3"/>
+	<map note="46" instr="BlackCortex Hihat open full edge"/>
+	<map note="47" instr="BlackCortex Tom 2"/>
+	<map note="48" instr="BlackCortex Tom 1"/>
+	<map note="49" instr="Sabian Crash 1 edge"/>
+	<map note="51" instr="Istanbul Ride bow"/>
+	<map note="53" instr="Istanbul Ride bell"/>
+	<map note="57" instr="Sabian Crash 2 edge"/>
+	<map note="59" instr="Istanbul Ride edge"/>
+</midimap>

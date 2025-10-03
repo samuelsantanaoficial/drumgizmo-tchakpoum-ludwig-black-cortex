@@ -1,0 +1,20 @@
+# MIDI note/CC name map
+59 Ride Edge
+57 Crash 2
+53 Ride Bell
+51 Ride Bow
+49 Crash 1
+48 Tom 1
+47 Tom 2
+46 Hihat Open
+45 Tom 3
+44 Hihat Pedal
+43 Floortom 1
+42 Hihat Closed
+41 Floortom 2
+40 Snare Edge
+39 Snare Rimshot
+38 Snare Center
+37 Snare Sidestick
+36 Kick
+35 Kick

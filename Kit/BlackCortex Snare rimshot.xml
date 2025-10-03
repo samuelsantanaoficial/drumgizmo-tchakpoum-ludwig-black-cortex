@@ -1,0 +1,113 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<instrument name="BlackCortex Snare rimshot" version="2.0">
+	<samples>
+		<sample power="01" name="BlackCortex Vers2 Snare rimshot A 01">
+			<audiofile filechannel="1" file="Samples/BlackCortex Vers2 Snare rimshot A 01.wav" channel="Snare Top"/>
+			<audiofile filechannel="2" file="Samples/BlackCortex Vers2 Snare rimshot A 01.wav" channel="Snare Bot"/>
+			<audiofile filechannel="3" file="Samples/BlackCortex Vers2 Snare rimshot A 01.wav" channel="Overhead L"/>
+			<audiofile filechannel="4" file="Samples/BlackCortex Vers2 Snare rimshot A 01.wav" channel="Overhead R"/>
+		</sample>
+		<sample power="01" name="BlackCortex Vers2 Snare rimshot B 01">
+			<audiofile filechannel="1" file="Samples/BlackCortex Vers2 Snare rimshot B 01.wav" channel="Snare Top"/>
+			<audiofile filechannel="2" file="Samples/BlackCortex Vers2 Snare rimshot B 01.wav" channel="Snare Bot"/>
+			<audiofile filechannel="3" file="Samples/BlackCortex Vers2 Snare rimshot B 01.wav" channel="Overhead L"/>
+			<audiofile filechannel="4" file="Samples/BlackCortex Vers2 Snare rimshot B 01.wav" channel="Overhead R"/>
+		</sample>
+		<sample power="02" name="BlackCortex Vers2 Snare rimshot A 02">
+			<audiofile filechannel="1" file="Samples/BlackCortex Vers2 Snare rimshot A 02.wav" channel="Snare Top"/>
+			<audiofile filechannel="2" file="Samples/BlackCortex Vers2 Snare rimshot A 02.wav" channel="Snare Bot"/>
+			<audiofile filechannel="3" file="Samples/BlackCortex Vers2 Snare rimshot A 02.wav" channel="Overhead L"/>
+			<audiofile filechannel="4" file="Samples/BlackCortex Vers2 Snare rimshot A 02.wav" channel="Overhead R"/>
+		</sample>
+		<sample power="02" name="BlackCortex Vers2 Snare rimshot B 02">
+			<audiofile filechannel="1" file="Samples/BlackCortex Vers2 Snare rimshot B 02.wav" channel="Snare Top"/>
+			<audiofile filechannel="2" file="Samples/BlackCortex Vers2 Snare rimshot B 02.wav" channel="Snare Bot"/>
+			<audiofile filechannel="3" file="Samples/BlackCortex Vers2 Snare rimshot B 02.wav" channel="Overhead L"/>
+			<audiofile filechannel="4" file="Samples/BlackCortex Vers2 Snare rimshot B 02.wav" channel="Overhead R"/>
+		</sample>
+		<sample power="03" name="BlackCortex Vers2 Snare rimshot A 03">
+			<audiofile filechannel="1" file="Samples/BlackCortex Vers2 Snare rimshot A 03.wav" channel="Snare Top"/>
+			<audiofile filechannel="2" file="Samples/BlackCortex Vers2 Snare rimshot A 03.wav" channel="Snare Bot"/>
+			<audiofile filechannel="3" file="Samples/BlackCortex Vers2 Snare rimshot A 03.wav" channel="Overhead L"/>
+			<audiofile filechannel="4" file="Samples/BlackCortex Vers2 Snare rimshot A 03.wav" channel="Overhead R"/>
+		</sample>
+		<sample power="03" name="BlackCortex Vers2 Snare rimshot B 03">
+			<audiofile filechannel="1" file="Samples/BlackCortex Vers2 Snare rimshot B 03.wav" channel="Snare Top"/>
+			<audiofile filechannel="2" file="Samples/BlackCortex Vers2 Snare rimshot B 03.wav" channel="Snare Bot"/>
+			<audiofile filechannel="3" file="Samples/BlackCortex Vers2 Snare rimshot B 03.wav" channel="Overhead L"/>
+			<audiofile filechannel="4" file="Samples/BlackCortex Vers2 Snare rimshot B 03.wav" channel="Overhead R"/>
+		</sample>
+		<sample power="04" name="BlackCortex Vers2 Snare rimshot A 04">
+			<audiofile filechannel="1" file="Samples/BlackCortex Vers2 Snare rimshot A 04.wav" channel="Snare Top"/>
+			<audiofile filechannel="2" file="Samples/BlackCortex Vers2 Snare rimshot A 04.wav" channel="Snare Bot"/>
+			<audiofile filechannel="3" file="Samples/BlackCortex Vers2 Snare rimshot A 04.wav" channel="Overhead L"/>
+			<audiofile filechannel="4" file="Samples/BlackCortex Vers2 Snare rimshot A 04.wav" channel="Overhead R"/>
+		</sample>
+		<sample power="04" name="BlackCortex Vers2 Snare rimshot B 04">
+			<audiofile filechannel="1" file="Samples/BlackCortex Vers2 Snare rimshot B 04.wav" channel="Snare Top"/>
+			<audiofile filechannel="2" file="Samples/BlackCortex Vers2 Snare rimshot B 04.wav" channel="Snare Bot"/>
+			<audiofile filechannel="3" file="Samples/BlackCortex Vers2 Snare rimshot B 04.wav" channel="Overhead L"/>
+			<audiofile filechannel="4" file="Samples/BlackCortex Vers2 Snare rimshot B 04.wav" channel="Overhead R"/>
+		</sample>
+		<sample power="05" name="BlackCortex Vers2 Snare rimshot A 05">
+			<audiofile filechannel="1" file="Samples/BlackCortex Vers2 Snare rimshot A 05.wav" channel="Snare Top"/>
+			<audiofile filechannel="2" file="Samples/BlackCortex Vers2 Snare rimshot A 05.wav" channel="Snare Bot"/>
+			<audiofile filechannel="3" file="Samples/BlackCortex Vers2 Snare rimshot A 05.wav" channel="Overhead L"/>
+			<audiofile filechannel="4" file="Samples/BlackCortex Vers2 Snare rimshot A 05.wav" channel="Overhead R"/>
+		</sample>
+		<sample power="05" name="BlackCortex Vers2 Snare rimshot B 05">
+			<audiofile filechannel="1" file="Samples/BlackCortex Vers2 Snare rimshot B 05.wav" channel="Snare Top"/>
+			<audiofile filechannel="2" file="Samples/BlackCortex Vers2 Snare rimshot B 05.wav" channel="Snare Bot"/>
+			<audiofile filechannel="3" file="Samples/BlackCortex Vers2 Snare rimshot B 05.wav" channel="Overhead L"/>
+			<audiofile filechannel="4" file="Samples/BlackCortex Vers2 Snare rimshot B 05.wav" channel="Overhead R"/>
+		</sample>
+		<sample power="06" name="BlackCortex Vers2 Snare rimshot A 06">
+			<audiofile filechannel="1" file="Samples/BlackCortex Vers2 Snare rimshot A 06.wav" channel="Snare Top"/>
+			<audiofile filechannel="2" file="Samples/BlackCortex Vers2 Snare rimshot A 06.wav" channel="Snare Bot"/>
+			<audiofile filechannel="3" file="Samples/BlackCortex Vers2 Snare rimshot A 06.wav" channel="Overhead L"/>
+			<audiofile filechannel="4" file="Samples/BlackCortex Vers2 Snare rimshot A 06.wav" channel="Overhead R"/>
+		</sample>
+		<sample power="06" name="BlackCortex Vers2 Snare rimshot B 06">
+			<audiofile filechannel="1" file="Samples/BlackCortex Vers2 Snare rimshot B 06.wav" channel="Snare Top"/>
+			<audiofile filechannel="2" file="Samples/BlackCortex Vers2 Snare rimshot B 06.wav" channel="Snare Bot"/>
+			<audiofile filechannel="3" file="Samples/BlackCortex Vers2 Snare rimshot B 06.wav" channel="Overhead L"/>
+			<audiofile filechannel="4" file="Samples/BlackCortex Vers2 Snare rimshot B 06.wav" channel="Overhead R"/>
+		</sample>
+		<sample power="07" name="BlackCortex Vers2 Snare rimshot A 07">
+			<audiofile filechannel="1" file="Samples/BlackCortex Vers2 Snare rimshot A 07.wav" channel="Snare Top"/>
+			<audiofile filechannel="2" file="Samples/BlackCortex Vers2 Snare rimshot A 07.wav" channel="Snare Bot"/>
+			<audiofile filechannel="3" file="Samples/BlackCortex Vers2 Snare rimshot A 07.wav" channel="Overhead L"/>
+			<audiofile filechannel="4" file="Samples/BlackCortex Vers2 Snare rimshot A 07.wav" channel="Overhead R"/>
+		</sample>
+		<sample power="07" name="BlackCortex Vers2 Snare rimshot B 07">
+			<audiofile filechannel="1" file="Samples/BlackCortex Vers2 Snare rimshot B 07.wav" channel="Snare Top"/>
+			<audiofile filechannel="2" file="Samples/BlackCortex Vers2 Snare rimshot B 07.wav" channel="Snare Bot"/>
+			<audiofile filechannel="3" file="Samples/BlackCortex Vers2 Snare rimshot B 07.wav" channel="Overhead L"/>
+			<audiofile filechannel="4" file="Samples/BlackCortex Vers2 Snare rimshot B 07.wav" channel="Overhead R"/>
+		</sample>
+		<sample power="08" name="BlackCortex Vers2 Snare rimshot A 08">
+			<audiofile filechannel="1" file="Samples/BlackCortex Vers2 Snare rimshot A 08.wav" channel="Snare Top"/>
+			<audiofile filechannel="2" file="Samples/BlackCortex Vers2 Snare rimshot A 08.wav" channel="Snare Bot"/>
+			<audiofile filechannel="3" file="Samples/BlackCortex Vers2 Snare rimshot A 08.wav" channel="Overhead L"/>
+			<audiofile filechannel="4" file="Samples/BlackCortex Vers2 Snare rimshot A 08.wav" channel="Overhead R"/>
+		</sample>
+		<sample power="08" name="BlackCortex Vers2 Snare rimshot B 08">
+			<audiofile filechannel="1" file="Samples/BlackCortex Vers2 Snare rimshot B 08.wav" channel="Snare Top"/>
+			<audiofile filechannel="2" file="Samples/BlackCortex Vers2 Snare rimshot B 08.wav" channel="Snare Bot"/>
+			<audiofile filechannel="3" file="Samples/BlackCortex Vers2 Snare rimshot B 08.wav" channel="Overhead L"/>
+			<audiofile filechannel="4" file="Samples/BlackCortex Vers2 Snare rimshot B 08.wav" channel="Overhead R"/>
+		</sample>
+		<sample power="09" name="BlackCortex Vers2 Snare rimshot A 09">
+			<audiofile filechannel="1" file="Samples/BlackCortex Vers2 Snare rimshot A 09.wav" channel="Snare Top"/>
+			<audiofile filechannel="2" file="Samples/BlackCortex Vers2 Snare rimshot A 09.wav" channel="Snare Bot"/>
+			<audiofile filechannel="3" file="Samples/BlackCortex Vers2 Snare rimshot A 09.wav" channel="Overhead L"/>
+			<audiofile filechannel="4" file="Samples/BlackCortex Vers2 Snare rimshot A 09.wav" channel="Overhead R"/>
+		</sample>
+		<sample power="09" name="BlackCortex Vers2 Snare rimshot B 09">
+			<audiofile filechannel="1" file="Samples/BlackCortex Vers2 Snare rimshot B 09.wav" channel="Snare Top"/>
+			<audiofile filechannel="2" file="Samples/BlackCortex Vers2 Snare rimshot B 09.wav" channel="Snare Bot"/>
+			<audiofile filechannel="3" file="Samples/BlackCortex Vers2 Snare rimshot B 09.wav" channel="Overhead L"/>
+			<audiofile filechannel="4" file="Samples/BlackCortex Vers2 Snare rimshot B 09.wav" channel="Overhead R"/>
+		</sample>
+	</samples>
+</instrument>

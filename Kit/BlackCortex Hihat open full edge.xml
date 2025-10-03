@@ -1,0 +1,95 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<instrument name="BlackCortex Hihat open full edge" version="2.0">
+	<samples>
+		<sample power="01" name="Black cortex HH full op edg A 01">
+			<audiofile filechannel="1" file="Samples/Black cortex HH full op edg A 01.wav" channel="Hihat"/>
+			<audiofile filechannel="2" file="Samples/Black cortex HH full op edg A 01.wav" channel="Overhead L"/>
+			<audiofile filechannel="3" file="Samples/Black cortex HH full op edg A 01.wav" channel="Overhead R"/>
+		</sample>
+		<sample power="01" name="Black cortex HH full op edg B 01">
+			<audiofile filechannel="1" file="Samples/Black cortex HH full op edg B 01.wav" channel="Hihat"/>
+			<audiofile filechannel="2" file="Samples/Black cortex HH full op edg B 01.wav" channel="Overhead L"/>
+			<audiofile filechannel="3" file="Samples/Black cortex HH full op edg B 01.wav" channel="Overhead R"/>
+		</sample>
+		<sample power="02" name="Black cortex HH full op edg A 02">
+			<audiofile filechannel="1" file="Samples/Black cortex HH full op edg A 02.wav" channel="Hihat"/>
+			<audiofile filechannel="2" file="Samples/Black cortex HH full op edg A 02.wav" channel="Overhead L"/>
+			<audiofile filechannel="3" file="Samples/Black cortex HH full op edg A 02.wav" channel="Overhead R"/>
+		</sample>
+		<sample power="02" name="Black cortex HH full op edg B 02">
+			<audiofile filechannel="1" file="Samples/Black cortex HH full op edg B 02.wav" channel="Hihat"/>
+			<audiofile filechannel="2" file="Samples/Black cortex HH full op edg B 02.wav" channel="Overhead L"/>
+			<audiofile filechannel="3" file="Samples/Black cortex HH full op edg B 02.wav" channel="Overhead R"/>
+		</sample>
+		<sample power="03" name="Black cortex HH full op edg A 03">
+			<audiofile filechannel="1" file="Samples/Black cortex HH full op edg A 03.wav" channel="Hihat"/>
+			<audiofile filechannel="2" file="Samples/Black cortex HH full op edg A 03.wav" channel="Overhead L"/>
+			<audiofile filechannel="3" file="Samples/Black cortex HH full op edg A 03.wav" channel="Overhead R"/>
+		</sample>
+		<sample power="03" name="Black cortex HH full op edg B 03">
+			<audiofile filechannel="1" file="Samples/Black cortex HH full op edg B 03.wav" channel="Hihat"/>
+			<audiofile filechannel="2" file="Samples/Black cortex HH full op edg B 03.wav" channel="Overhead L"/>
+			<audiofile filechannel="3" file="Samples/Black cortex HH full op edg B 03.wav" channel="Overhead R"/>
+		</sample>
+		<sample power="04" name="Black cortex HH full op edg A 04">
+			<audiofile filechannel="1" file="Samples/Black cortex HH full op edg A 04.wav" channel="Hihat"/>
+			<audiofile filechannel="2" file="Samples/Black cortex HH full op edg A 04.wav" channel="Overhead L"/>
+			<audiofile filechannel="3" file="Samples/Black cortex HH full op edg A 04.wav" channel="Overhead R"/>
+		</sample>
+		<sample power="04" name="Black cortex HH full op edg B 04">
+			<audiofile filechannel="1" file="Samples/Black cortex HH full op edg B 04.wav" channel="Hihat"/>
+			<audiofile filechannel="2" file="Samples/Black cortex HH full op edg B 04.wav" channel="Overhead L"/>
+			<audiofile filechannel="3" file="Samples/Black cortex HH full op edg B 04.wav" channel="Overhead R"/>
+		</sample>
+		<sample power="05" name="Black cortex HH full op edg A 05">
+			<audiofile filechannel="1" file="Samples/Black cortex HH full op edg A 05.wav" channel="Hihat"/>
+			<audiofile filechannel="2" file="Samples/Black cortex HH full op edg A 05.wav" channel="Overhead L"/>
+			<audiofile filechannel="3" file="Samples/Black cortex HH full op edg A 05.wav" channel="Overhead R"/>
+		</sample>
+		<sample power="05" name="Black cortex HH full op edg B 05">
+			<audiofile filechannel="1" file="Samples/Black cortex HH full op edg B 05.wav" channel="Hihat"/>
+			<audiofile filechannel="2" file="Samples/Black cortex HH full op edg B 05.wav" channel="Overhead L"/>
+			<audiofile filechannel="3" file="Samples/Black cortex HH full op edg B 05.wav" channel="Overhead R"/>
+		</sample>
+		<sample power="06" name="Black cortex HH full op edg A 06">
+			<audiofile filechannel="1" file="Samples/Black cortex HH full op edg A 06.wav" channel="Hihat"/>
+			<audiofile filechannel="2" file="Samples/Black cortex HH full op edg A 06.wav" channel="Overhead L"/>
+			<audiofile filechannel="3" file="Samples/Black cortex HH full op edg A 06.wav" channel="Overhead R"/>
+		</sample>
+		<sample power="06" name="Black cortex HH full op edg B 06">
+			<audiofile filechannel="1" file="Samples/Black cortex HH full op edg B 06.wav" channel="Hihat"/>
+			<audiofile filechannel="2" file="Samples/Black cortex HH full op edg B 06.wav" channel="Overhead L"/>
+			<audiofile filechannel="3" file="Samples/Black cortex HH full op edg B 06.wav" channel="Overhead R"/>
+		</sample>
+		<sample power="07" name="Black cortex HH full op edg A 07">
+			<audiofile filechannel="1" file="Samples/Black cortex HH full op edg A 07.wav" channel="Hihat"/>
+			<audiofile filechannel="2" file="Samples/Black cortex HH full op edg A 07.wav" channel="Overhead L"/>
+			<audiofile filechannel="3" file="Samples/Black cortex HH full op edg A 07.wav" channel="Overhead R"/>
+		</sample>
+		<sample power="07" name="Black cortex HH full op edg B 07">
+			<audiofile filechannel="1" file="Samples/Black cortex HH full op edg B 07.wav" channel="Hihat"/>
+			<audiofile filechannel="2" file="Samples/Black cortex HH full op edg B 07.wav" channel="Overhead L"/>
+			<audiofile filechannel="3" file="Samples/Black cortex HH full op edg B 07.wav" channel="Overhead R"/>
+		</sample>
+		<sample power="08" name="Black cortex HH full op edg A 08">
+			<audiofile filechannel="1" file="Samples/Black cortex HH full op edg A 08.wav" channel="Hihat"/>
+			<audiofile filechannel="2" file="Samples/Black cortex HH full op edg A 08.wav" channel="Overhead L"/>
+			<audiofile filechannel="3" file="Samples/Black cortex HH full op edg A 08.wav" channel="Overhead R"/>
+		</sample>
+		<sample power="08" name="Black cortex HH full op edg B 08">
+			<audiofile filechannel="1" file="Samples/Black cortex HH full op edg B 08.wav" channel="Hihat"/>
+			<audiofile filechannel="2" file="Samples/Black cortex HH full op edg B 08.wav" channel="Overhead L"/>
+			<audiofile filechannel="3" file="Samples/Black cortex HH full op edg B 08.wav" channel="Overhead R"/>
+		</sample>
+		<sample power="09" name="Black cortex HH full op edg A 09">
+			<audiofile filechannel="1" file="Samples/Black cortex HH full op edg A 09.wav" channel="Hihat"/>
+			<audiofile filechannel="2" file="Samples/Black cortex HH full op edg A 09.wav" channel="Overhead L"/>
+			<audiofile filechannel="3" file="Samples/Black cortex HH full op edg A 09.wav" channel="Overhead R"/>
+		</sample>
+		<sample power="09" name="Black cortex HH full op edg B 09">
+			<audiofile filechannel="1" file="Samples/Black cortex HH full op edg B 09.wav" channel="Hihat"/>
+			<audiofile filechannel="2" file="Samples/Black cortex HH full op edg B 09.wav" channel="Overhead L"/>
+			<audiofile filechannel="3" file="Samples/Black cortex HH full op edg B 09.wav" channel="Overhead R"/>
+		</sample>
+	</samples>
+</instrument>
