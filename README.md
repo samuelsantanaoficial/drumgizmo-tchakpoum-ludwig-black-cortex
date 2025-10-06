@@ -52,22 +52,62 @@ Demonstração no [Youtube](https://www.youtube.com/watch?time_continue=37&v=KRn
 
 ## Observações
 
-- Audios originais por; [tchackpoum](https://www.tchackpoum.com/).
-- precisei normalizar os audio usando `ffmpeg`.
-- Abaixo um tabela mostrando quais audios foram modificados.
+Audios originais por; [tchackpoum](https://www.tchackpoum.com/).
+precisei normalizar os audio usando `ffmpeg`.
 
-Áudios            | Ajuste
-------------------|-------
-Crash 1           | -9dB
-Crash 2           | -12dB
-Ride              | +6dB
-Hihat Open full   | -6dB
-Hihat Closed edge | -6dB
-Tom 1             | -3dB
-Tom 2             | -3dB
-Tom 3             | -3dB
-Floortom 1        | -3dB
-Floortom 2        | -3dB
-Snare sidestick   | -9dB
-Snare rimshot     | +3dB
+- script.sh
+```bash
+#!/bin/bash
+
+GAIN=$1
+LIST=$2
+
+if [ -z "$GAIN" ] || [ -z "$LIST" ]; then
+    echo "Uso: $0 <ganho em dB> <arquivo_lista.txt>"
+    exit 1
+fi
+
+while IFS= read -r file
+do
+    if [ -f "$file" ]; then
+        tmp="tmp_$$.${file##*.}"
+        ffmpeg -y -i "$file" -af "volume=${GAIN}dB" "$tmp"
+        mv -f "$tmp" "$file"
+        echo "Processado e substituído: $file"
+    else
+        echo "Arquivo não encontrado: $file"
+    fi
+done < "$LIST"
+```
+- arquivo.txt (com a linsta dos arquivos de audio)
+```txt
+audio 1.wav
+audio 2.wav
+audio 3.wav
+audio 4.wav
+audio 5.wav
+```
+- exemplo de uso:
+```bash
+./normalize.sh +6 arquivos.txt
+```
+
+Abaixo um tabela mostrando quais audios foram modificados.
+
+Áudios modificados               | Ajuste
+---------------------------------|-------
+Sabian edge                      | -9dB
+Sabian 16 edge                   | -12dB
+Ride Istanbul agop sigature bell | +6dB
+Ride Istanbul agop sigature bow  | +6dB
+Ride Istanbul agop sigature edge | +6dB
+Black cortex HH full op edg      | -6dB
+Black cortex HH clo edg          | -6dB
+Black cortex Tom 12v2 ctr        | -3dB
+Black cortex Tom 13v2 ctr        | -3dB
+Black cortex Tom 14 v2 ctr       | -3dB
+Black cortex Floor tom 18 v2 ctr | -3dB
+Black cortex Floor tom 1 v2      | -3dB
+Black cortex snare side stick    | -9dB
+BlackCortex Vers2 Snare rimshot  | +3dB
 
