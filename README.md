@@ -2,6 +2,7 @@
 Kit de bateria para [drumgizmo](https://drumgizmo.org/wiki/doku.php?id=start) usando amostras de audio do [tchackpoum](https://www.tchackpoum.com/). 
 
 Demonstração no ReaSamploMatic5000: [Youtube](https://www.youtube.com/watch?time_continue=37&v=KRnmregWpho&embeds_referring_euri=https%3A%2F%2Fwww.tchackpoum.com%2F&source_ve_path=Mjg2NjY) *(original)*
+
 Demonstração no Drumgizmo: [YouTube](https://youtu.be/jIvPhUZRNZs?si=xa_qMiezaxl9aixl)
 
 ## Sobre o Kit
